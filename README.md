@@ -126,6 +126,3 @@ genellenemediği görüldü.
 Projede şu kütüphaneler kullanıldı: numpy, pandas, scikit-learn, xgboost, lightgbm,
 catboost, matplotlib, seaborn, joblib
 
----
-
-**Author / Hazırlayan:** Ulya Büşra PACCİ
