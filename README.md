@@ -43,8 +43,8 @@ The Alsaify test used signal scaling based on Alsaify's own statistics. The
 large drop shows that the model does not generalize across datasets.
 
 ### Files
-- `csi_har.ipynb`: training and evaluation
-- `xgb_model_test.ipynb`: cross-dataset test
+- `HarFi_Code.ipynb`: training and evaluation
+- `HarFİ_xgb_model_test.ipynb`: cross-dataset test
 
 ### Requirements
 numpy, pandas, scikit-learn, xgboost, lightgbm, catboost, matplotlib, seaborn, joblib
@@ -89,8 +89,8 @@ Alsaify testinde sinyal ölçeklemesi Alsaify'ın kendi istatistikleriyle
 yapılmıştır. Büyük düşüş, modelin veri setleri arasında genellenemediğini gösterir.
 
 ### Dosyalar
-- `csi_har.ipynb`: eğitim ve değerlendirme
-- `xgb_model_test.ipynb`: farklı veri setinde test
+- `HarFi_Code.ipynb`: eğitim ve değerlendirme
+- `HarFi_xgb_test.ipynb`: farklı veri setinde test
 
 ### Gereksinimler
 numpy, pandas, scikit-learn, xgboost, lightgbm, catboost, matplotlib, seaborn, joblib
